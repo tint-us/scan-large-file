@@ -1,0 +1,1 @@
+powershell -ExecutionPolicy Bypass -File "C:\a-scanlargefile\scan.ps1"
